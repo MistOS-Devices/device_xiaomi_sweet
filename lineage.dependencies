@@ -54,7 +54,7 @@
     "branch": "rr"
   },
   {
-    "repository": "6150-lab/android_kernel_xiaomi_sm6150",
+    "repository": "6150-lab/kernel_xiaomi_sm6150",
     "target_path": "kernel/xiaomi/sm6150",
     "remote": "github-non-los",
     "branch": "17.0"
